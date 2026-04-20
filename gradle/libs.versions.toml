@@ -1,0 +1,13 @@
+[versions]
+dotenv = "4.0.0"
+commons = "0.1.0"
+
+log4j = "2.25.4"
+
+[plugins]
+dotenv = { version.ref = "dotenv", id = "co.uzzu.dotenv.gradle" }
+commons = { version.ref = "commons", id = "dev.lyranie.commons-gradle" }
+publish = { id = "maven-publish" }
+
+[libraries]
+log4j = { group = "org.apache.logging.log4j", name = "log4j-core", version.ref = "log4j" }
